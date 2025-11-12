@@ -1,0 +1,95 @@
+html, body, #app {
+  height: 100%;
+  margin: 0;
+  padding: 0
+}
+
+.el-button {
+  margin-bottom: 8px;
+}
+
+/* 面包屑导航 */
+.el-breadcrumb {
+  margin-bottom: 15px;
+  /* font-size: 12px; */
+}
+
+/* 卡片视图阴影 */
+.el-card {
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.15) !important;
+}
+
+.el-table {
+  margin-top: 15px;
+  font-size: 12px;
+}
+
+.el-pagination {
+  margin-top: 15px;
+}
+
+/* --- 【VI 优化】全局 VI 规范 (合并) --- */
+:root {
+/* --- 1. 形状修改 (保留) --- */
+--el-border-radius-base: 2px; /* Element UI 默认是 4px */
+
+/* --- 2. 【已修正】学校 VI 色彩规范 --- */
+
+/* 基础色调 (用于 common.css 和 Home.vue) */
+--color-school-dark-green: #005B30; /* 墨绿色 (用作背景) */
+--color-school-bit-green: #3D9A4F; /* 北理绿 (用作高亮/激活) */
+--color-school-brown: #A13E0B; /* 褐色 (用作点缀) */
+
+/* 派生色 (用于 Element UI 按钮状态) */
+--color-primary: var(--color-school-bit-green);      /* #3D9A4F */
+--color-primary-light: #4dc068; /* 北理绿-亮 (Hover) */
+--color-primary-dark: #2d7a3a;  /* 北理绿-暗 (Active) */
+}
+
+/* --- 形状修改 (应用) --- */
+.el-button, .el-card, .el-input__inner, .el-breadcrumb {
+  border-radius: var(--el-border-radius-base) !important;
+}
+.el-pagination.is-background .el-pager li {
+  border-radius: var(--el-border-radius-base) !important;
+}
+/* --- 形状修改结束 --- */
+
+
+/* --- 【VI 优化】应用“北理绿”主题 (覆盖 Element UI 默认蓝色) --- */
+
+/* 按钮和主要元素 */
+.el-button--primary {
+background-color: var(--color-primary) !important;
+border-color: var(--color-primary) !important;
+}
+.el-button--primary:hover, .el-button--primary:focus {
+background-color: var(--color-primary-light) !important;
+border-color: var(--color-primary-light) !important;
+}
+.el-button--primary:active {
+background-color: var(--color-primary-dark) !important;
+border-color: var(--color-primary-dark) !important;
+}
+
+/* 链接和文字按钮 */
+.el-breadcrumb__inner a:hover, .el-link--primary, .el-link--primary:hover {
+color: var(--color-primary) !important;
+}
+
+/* 分页器选中的颜色 */
+.el-pagination.is-background .el-pager li:not(.disabled).active {
+background-color: var(--color-primary) !important;
+}
+
+/* 输入框聚焦时的边框颜色 */
+.el-input__inner:focus, .el-select .el-input.is-focus .el-input__inner {
+border-color: var(--color-primary) !important;
+}
+
+/* 开关 (Switch) 选中的颜色 */
+.el-switch.is-checked .el-switch__core {
+background-color: var(--color-primary) !important;
+border-color: var(--color-primary) !important;
+}
+/* --- 主题覆盖结束 --- */

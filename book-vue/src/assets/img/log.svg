@@ -1,0 +1,15 @@
+<svg width="260" height="40" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <style>
+      .bg { fill: #009A7C; }
+      .text-white { fill: #FFFFFF; font-weight: bold; font-family: Arial, sans-serif; font-size: 22px; }
+      .text-dark { fill: #333333; font-weight: bold; font-family: Arial, sans-serif; font-size: 22px; }
+    </style>
+  </defs>
+  
+  <rect class="bg" width="65" height="40" rx="5" ry="5"/>
+  
+  <text class="text-white" x="32.5" y="28" text-anchor="middle">BIT</text>
+  
+  <text class="text-dark" x="78" y="28">GAUSS-Group2</text>
+</svg>

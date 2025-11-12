@@ -1,0 +1,8 @@
+# src\main\resources\application-mysql.yml
+spring:
+  #  配置数据源
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/book?useSSL=FALSE&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
+    username: root
+    password: Ykl12138!

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="book.mapper.BorrowInfoMapper">
+    <select id="canBorrow" databaseId="postgresql" resultType="java.lang.Boolean">
+        select * from select_stock_func(#{bookId});
+    </select>
+
+    <select id="canBorrow" databaseId="mysql" resultType="java.lang.Boolean">
+        CALL SELECT_STOCK_PROC(#{bookId});
+    </select>
+</mapper>
